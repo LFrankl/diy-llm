@@ -1,0 +1,10 @@
+# pixi environments
+.pixi/*
+!.pixi/config.toml
+
+# local datasets
+dataset/pretrain_t2t.jsonl
+
+# Python bytecode
+__pycache__/
+*.py[cod]

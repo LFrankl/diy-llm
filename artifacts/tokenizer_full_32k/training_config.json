@@ -1,0 +1,20 @@
+{
+  "dataset_files": [
+    "dataset/pretrain_t2t.jsonl"
+  ],
+  "tokenizer_backend": "metaspace_bpe",
+  "text_key": "text",
+  "requested_vocab_size": 32768,
+  "trained_vocab_size": 32768,
+  "min_frequency": 2,
+  "limit_alphabet": 6000,
+  "trained_examples": 8468827,
+  "special_tokens": {
+    "unk_token": "<unk>",
+    "pad_token": "<pad>",
+    "bos_token": "<bos>",
+    "eos_token": "<eos>",
+    "mask_token": "<mask>"
+  },
+  "model_max_length": 4096
+}
